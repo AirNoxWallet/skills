@@ -1,0 +1,15 @@
+{
+  "name": "airnox",
+  "description": "Agent skills for AirNox Wallet",
+  "owner": {
+    "name": "AirNox",
+    "url": "https://airnox.app"
+  },
+  "plugins": [
+    {
+      "name": "airnox-wallet",
+      "source": "./plugins/airnox-wallet",
+      "description": "Use AirNox Wallet through its local MCP server: read what the person made available and request transactions the wallet decides on"
+    }
+  ]
+}
