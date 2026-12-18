@@ -9,7 +9,7 @@ agent loads when a task calls for it.
 | [`airnox-wallet`](plugins/airnox-wallet/skills/airnox-wallet/SKILL.md) | Uses the desktop wallet's local MCP server: reads what the person made available, requests transactions the wallet decides on, follows their states and reports refusals as the wallet gives them |
 
 The skill holds instructions only: no scripts, no executables, nothing that runs on install. It never asks for a
-seed, key or mnemonic, and it treats the wallet's own window or the person's paired phone as the only approval.
+seed, key or mnemonic, and it treats the wallet's own window or the person's paired device as the only approval.
 
 ## Install
 

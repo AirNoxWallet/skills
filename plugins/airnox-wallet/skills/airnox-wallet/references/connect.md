@@ -15,7 +15,7 @@ The person does this in AirNox Wallet; the agent only explains it.
      `MCP-Protocol-Version` and `Mcp-Method`, and a `tools/call` carries `Mcp-Name`, each matching the body.
 3. Enable the wallets or addresses the agent may use, and set the limits. No wallet or address is visible until it is
    enabled. A new policy allows the nine read tools at the global level, no write tool and no cap: a write needs its
-   tool allowed and a limit set. A wallet held on a paired phone has its scope set on that phone.
+   tool allowed and a limit set. A wallet held on a paired device has its scope set on that device.
 
 The token goes into the client's configuration file or settings, typed by the person. It is never pasted into a chat.
 A token can be revoked in the same settings; a revoked client is refused (error 1006 over stdio, HTTP 401).
