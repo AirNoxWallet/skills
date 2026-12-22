@@ -1,0 +1,74 @@
+{
+  "type": "airnox-mcp-limits",
+  "version": 1,
+  "limits": {
+    "tools": [
+      "list_wallets",
+      "list_addresses",
+      "get_balances",
+      "get_prices",
+      "get_policy",
+      "estimate_fee",
+      "list_transactions",
+      "get_transaction",
+      "call_contract_read",
+      "send_transaction"
+    ],
+    "ask_above": null,
+    "contacts_only": false,
+    "only_listed_assets": true,
+    "usd": {
+      "hour": null,
+      "day": "100",
+      "total": null
+    },
+    "writes": {
+      "hour": 5,
+      "day": 20
+    },
+    "assets": [
+      {
+        "chain": "nt:evm:ci:1",
+        "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "decimals": 6,
+        "hour": null,
+        "day": "100",
+        "total": null
+      },
+      {
+        "chain": "nt:evm:ci:1",
+        "asset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "decimals": 6,
+        "hour": null,
+        "day": "100",
+        "total": null
+      },
+      {
+        "chain": "nt:evm:ci:42161",
+        "asset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "decimals": 6,
+        "hour": null,
+        "day": "100",
+        "total": null
+      },
+      {
+        "chain": "nt:evm:ci:42161",
+        "asset": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+        "decimals": 6,
+        "hour": null,
+        "day": "100",
+        "total": null
+      },
+      {
+        "chain": "nt:evm:ci:8453",
+        "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "decimals": 6,
+        "hour": null,
+        "day": "100",
+        "total": null
+      }
+    ],
+    "contracts": null
+  },
+  "fee_bounds": null
+}

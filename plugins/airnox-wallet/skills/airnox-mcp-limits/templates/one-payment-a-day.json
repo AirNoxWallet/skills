@@ -1,0 +1,33 @@
+{
+  "type": "airnox-mcp-limits",
+  "version": 1,
+  "limits": {
+    "tools": [
+      "list_wallets",
+      "list_addresses",
+      "get_balances",
+      "get_prices",
+      "get_policy",
+      "estimate_fee",
+      "list_transactions",
+      "get_transaction",
+      "call_contract_read",
+      "send_transaction"
+    ],
+    "ask_above": null,
+    "contacts_only": false,
+    "only_listed_assets": false,
+    "usd": {
+      "hour": null,
+      "day": "100",
+      "total": null
+    },
+    "writes": {
+      "hour": null,
+      "day": 1
+    },
+    "assets": [],
+    "contracts": null
+  },
+  "fee_bounds": null
+}

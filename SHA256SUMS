@@ -1,3 +1,15 @@
-d7b84adbf29c1446b9930800e3995eb591476272e039342b2481c41974086b0b  plugins/airnox-wallet/skills/airnox-wallet/SKILL.md
+a69383990275effac3c1703ee36a0cffe1bb33eb69f755aa15d22c37733bffe5  plugins/airnox-wallet/skills/airnox-mcp-limits/SKILL.md
+d283f81a18e43a34a7f3c6321663a4e0b641d5e9583a66ad4bd01196dea5bbc8  plugins/airnox-wallet/skills/airnox-mcp-limits/references/format.md
+26e4da060800bc62b095df2b5c7cb689f6575df1f39380ece08b3ee34de57b78  plugins/airnox-wallet/skills/airnox-mcp-limits/references/limits.schema.json
+5336def8fb60b91d8f0feb2fac1795a3f4a20b21c3c52515a9c5c8c7b9b6f7a1  plugins/airnox-wallet/skills/airnox-mcp-limits/references/tokens.md
+64c3e3a148c9dfc66b5775808794bb0b5232717800edef6946d4e9abd1982380  plugins/airnox-wallet/skills/airnox-mcp-limits/templates/daily-work.json
+4f69fecf473d3e443e98e742d980cc5bf2e6f476f6d6498bc834b0a6f9f34072  plugins/airnox-wallet/skills/airnox-mcp-limits/templates/everything-asks.json
+f4241338577fa234ca5d7e3a97b2428d0d6f287d99901edf3d82dc9043b8c421  plugins/airnox-wallet/skills/airnox-mcp-limits/templates/one-payment-a-day.json
+1ded5dbc799f72349985ac228e5bf33642d5b52ad3913e5fa8906ad825bff296  plugins/airnox-wallet/skills/airnox-mcp-limits/templates/read-only.json
+be32f308a9c49d02757e8ae7fb079d5e175c76750c9ba74acd02532f1ccf7a99  plugins/airnox-wallet/skills/airnox-mcp-limits/templates/saved-contacts-only.json
+a4a57c589e011383d28da4cff7c5a300f8a11a2f2c03f4525f7b0db50a5c5175  plugins/airnox-wallet/skills/airnox-mcp-limits/templates/small-daily.json
+db5942ab9fa692324a5c4ee605f293785edb00dad16c2586e17c473765e53cbf  plugins/airnox-wallet/skills/airnox-mcp-limits/templates/stablecoins.json
+4f7d9c5fea9ef5b73c190227e559e50c4da6317911b9d883969933809002ab8c  plugins/airnox-wallet/skills/airnox-mcp-limits/templates/testnets-only.json
+87f1fe41fdfc9cd056357bbeb046ea752853b152f205c4fc01bb076c35c0bd41  plugins/airnox-wallet/skills/airnox-wallet/SKILL.md
 bb558af4223df1c377fb774f4bcc7caf09b1f520ca3c1c375590780d56297525  plugins/airnox-wallet/skills/airnox-wallet/references/connect.md
-3d696fbdcf115a8b4df028207efe28d42a7f93d38a80921d09bc634bd0b6d880  plugins/airnox-wallet/skills/airnox-wallet/references/tools.md
+8ebd69fab93a31f8c6288b37d47408a87809438b8f98d9c4ac306ae858dcec26  plugins/airnox-wallet/skills/airnox-wallet/references/tools.md

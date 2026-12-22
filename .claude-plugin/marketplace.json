@@ -9,7 +9,7 @@
     {
       "name": "airnox-wallet",
       "source": "./plugins/airnox-wallet",
-      "description": "Use AirNox Wallet through its local MCP server: read what the person made available and request transactions the wallet decides on"
+      "description": "Use AirNox Wallet through its local MCP server: read what the person made available and request transactions the wallet decides on; write files of MCP limits for the person to import"
     }
   ]
 }

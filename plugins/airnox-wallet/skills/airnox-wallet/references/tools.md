@@ -35,7 +35,8 @@ worth more than `ask_above_usd` dollars with its fee or has no price. The strict
 nothing.
 
 `recipients`: whom a send may pay at that level: `any`, or `saved_contacts`, the contacts the person saved for the
-sending wallet, and never a contract. One level that says `saved_contacts` is enough.
+sending wallet, and never a contract; the person's own addresses in this wallet pass too. One level that says
+`saved_contacts` is enough.
 
 `assets`: what a write may spend at that level: `any`, or `listed`, only the assets in that level's `units`, none when
 it has no `units`. Every level that says `listed` must list the asset. The network fee may be in another coin.

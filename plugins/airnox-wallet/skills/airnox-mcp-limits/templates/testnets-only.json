@@ -1,0 +1,100 @@
+{
+  "type": "airnox-mcp-limits",
+  "version": 1,
+  "limits": {
+    "tools": [
+      "list_wallets",
+      "list_addresses",
+      "get_balances",
+      "get_prices",
+      "get_policy",
+      "estimate_fee",
+      "list_transactions",
+      "get_transaction",
+      "call_contract_read",
+      "send_transaction",
+      "speed_up_transaction",
+      "cancel_transaction"
+    ],
+    "ask_above": null,
+    "contacts_only": false,
+    "only_listed_assets": true,
+    "usd": {
+      "hour": "0",
+      "day": null,
+      "total": null
+    },
+    "writes": {
+      "hour": null,
+      "day": null
+    },
+    "assets": [
+      {
+        "chain": "nt:evm:ci:11155111",
+        "asset": "native",
+        "decimals": 18,
+        "hour": null,
+        "day": "0.1",
+        "total": null
+      },
+      {
+        "chain": "nt:evm:ci:84532",
+        "asset": "native",
+        "decimals": 18,
+        "hour": null,
+        "day": "0.05",
+        "total": null
+      },
+      {
+        "chain": "nt:evm:ci:421614",
+        "asset": "native",
+        "decimals": 18,
+        "hour": null,
+        "day": "0.05",
+        "total": null
+      },
+      {
+        "chain": "nt:evm:ci:11155420",
+        "asset": "native",
+        "decimals": 18,
+        "hour": null,
+        "day": "0.05",
+        "total": null
+      },
+      {
+        "chain": "nt:evm:ci:97",
+        "asset": "native",
+        "decimals": 18,
+        "hour": null,
+        "day": "0.1",
+        "total": null
+      },
+      {
+        "chain": "nt:bitcoin:ci:bitcoin_testnet",
+        "asset": "native",
+        "decimals": 8,
+        "hour": null,
+        "day": "0.001",
+        "total": null
+      },
+      {
+        "chain": "nt:solana:ci:devnet",
+        "asset": "native",
+        "decimals": 9,
+        "hour": null,
+        "day": "1",
+        "total": null
+      },
+      {
+        "chain": "nt:sui:ci:testnet",
+        "asset": "native",
+        "decimals": 9,
+        "hour": null,
+        "day": "1",
+        "total": null
+      }
+    ],
+    "contracts": null
+  },
+  "fee_bounds": null
+}

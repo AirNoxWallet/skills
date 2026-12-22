@@ -1,8 +1,8 @@
 {
   "name": "airnox-wallet",
   "displayName": "AirNox Wallet",
-  "version": "0.1.1",
-  "description": "An agent skill for AirNox Wallet's local MCP server: reads, transaction requests, states and refusals, and the rules an agent keeps around a non-custodial wallet",
+  "version": "0.2.0",
+  "description": "Agent skills for AirNox Wallet: its local MCP server (reads, transaction requests, states and refusals), and files of MCP limits written from plain words for the person to import",
   "author": {
     "name": "Dmitry Mandrika",
     "email": "dm@censync.com"
